@@ -4,6 +4,8 @@ Computer vision that turns football game film into a top-down play map: it works
 camera is pointing, finds and tracks the players, and redraws each play from above with the
 formation and run or pass tagged.
 
+![Tracking drawn on game film: each ring is a player the system found, coloured by team](docs/tracked.gif)
+
 ![One play as the camera saw it, and the same play from above](docs/hero.jpg)
 
 This is a research prototype and a portfolio piece, not a product. It was scored against a whole
@@ -27,8 +29,9 @@ change a formation name.
 
 ## Footage and licence
 
-No game footage is in this repository. The pictures here are drawn from the tool's own tracking
-data. Bring your own film. Player detection uses [Ultralytics](https://github.com/ultralytics/ultralytics)
+The clip at the top is one play from a public YouTube video of a high school game, with the
+tool's tracking drawn on. It is the only footage here; the other pictures are drawn from the
+tool's own tracking data. Bring your own film. Player detection uses [Ultralytics](https://github.com/ultralytics/ultralytics)
 YOLO, which is AGPL-3.0; keep that in mind before building anything hosted on top of this.
 
 ## Run it
