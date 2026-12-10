@@ -1,0 +1,6 @@
+ultralytics==8.4.231
+opencv-python==5.1.0.95
+scikit-learn==1.10.0
+lap==0.5.14
+scenedetect==0.7.4
+easyocr==1.7.2
